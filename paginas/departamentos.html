@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Departamentos de Guatemala</title>
+
+    <link rel="stylesheet" href="../css/estilos.css">
+
+</head>
+
+
+<body>
+
+
+<header class="page-header">
+
+    <div class="page-header-inner">
+
+        <strong> Tecnología para Guatemala</strong>
+
+        <a href="../index.html" class="back-button">
+            ← Volver al inicio
+        </a>
+
+    </div>
+
+</header>
+
+
+<main class="page-container">
+
+
+    <section class="page-title">
+
+        <h1> Departamentos de Guatemala</h1>
+
+        <p>
+            Selecciona un departamento para conocer
+            información sobre él.
+        </p>
+
+    </section>
+
+
+    <section class="app-box">
+
+
+        <div class="form-group">
+
+            <label for="departamento">
+
+                Selecciona un departamento:
+
+            </label>
+
+
+            <select id="departamento" onchange="mostrarDepartamento()">
+
+                <option value="">
+                    -- Selecciona --
+                </option>
+
+                <option value="altaVerapaz">
+                    Alta Verapaz
+                </option>
+
+                <option value="bajaVerapaz">
+                    Baja Verapaz
+                </option>
+
+                <option value="chimaltenango">
+                    Chimaltenango
+                </option>
+
+                <option value="chiquimula">
+                    Chiquimula
+                </option>
+
+                <option value="peten">
+                    Petén
+                </option>
+
+                <option value="progreso">
+                    El Progreso
+                </option>
+
+                <option value="quiche">
+                    Quiché
+                </option>
+
+                <option value="escuintla">
+                    Escuintla
+                </option>
+
+                <option value="guatemala">
+                    Guatemala
+                </option>
+
+                <option value="huehuetenango">
+                    Huehuetenango
+                </option>
+
+                <option value="izabal">
+                    Izabal
+                </option>
+
+                <option value="jalapa">
+                    Jalapa
+                </option>
+
+                <option value="jutiapa">
+                    Jutiapa
+                </option>
+
+                <option value="quetzaltenango">
+                    Quetzaltenango
+                </option>
+
+                <option value="retalhuleu">
+                    Retalhuleu
+                </option>
+
+                <option value="sacatepequez">
+                    Sacatepéquez
+                </option>
+
+                <option value="sanMarcos">
+                    San Marcos
+                </option>
+
+                <option value="santaRosa">
+                    Santa Rosa
+                </option>
+
+                <option value="solola">
+                    Sololá
+                </option>
+
+                <option value="suchitepequez">
+                    Suchitepéquez
+                </option>
+
+                <option value="totonicapan">
+                    Totonicapán
+                </option>
+
+                <option value="zacapa">
+                    Zacapa
+                </option>
+
+            </select>
+
+        </div>
+
+
+    </section>
+
+
+    <section id="informacionDepartamento"
+             class="department-info">
+
+        <img
+            id="imagenDepartamento"
+            src=""
+            alt="Imagen del departamento"
+        >
+
+
+        <div class="department-content">
+
+            <h2 id="nombreDepartamento"></h2>
+
+            <p id="descripcionDepartamento"></p>
+
+
+            <div class="info-grid">
+
+
+                <div class="info-item">
+
+                    <strong> Cabecera departamental</strong>
+
+                    <span id="cabecera"></span>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <strong> Extensión territorial</strong>
+
+                    <span id="extension"></span>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <strong> Población aproximada</strong>
+
+                    <span id="poblacion"></span>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <strong> Clima predominante</strong>
+
+                    <span id="clima"></span>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <strong> Lugar turístico destacado</strong>
+
+                    <span id="turismo"></span>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<footer>
+
+    <p>
+        Programa 2 · Estructuras Condicionales
+    </p>
+
+</footer>
+
+
+<script src="../js/departamentos.js"></script>
+
+</body>
+
+</html>

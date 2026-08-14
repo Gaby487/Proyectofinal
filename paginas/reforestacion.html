@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reforestación Comunitaria</title>
+
+    <link rel="stylesheet" href="../css/estilos.css">
+
+</head>
+
+
+<body>
+
+
+<header class="page-header">
+
+    <div class="page-header-inner">
+
+        <strong> Tecnología para Guatemala</strong>
+
+        <a href="../index.html" class="back-button">
+            ← Volver al inicio
+        </a>
+
+    </div>
+
+</header>
+
+
+<main class="page-container">
+
+
+    <section class="page-title">
+
+        <h1> Reforestación Comunitaria</h1>
+
+        <p>
+            Simula la siembra de árboles realizada
+            por una comunidad de voluntarios.
+        </p>
+
+    </section>
+
+
+    <section class="app-box">
+
+
+        <div class="form-group">
+
+            <label for="voluntarios">
+
+                Número de voluntarios
+
+            </label>
+
+            <input
+                type="number"
+                id="voluntarios"
+                min="1"
+                placeholder="Ejemplo: 5"
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="arboles">
+
+                Árboles que sembrará cada voluntario
+
+            </label>
+
+            <input
+                type="number"
+                id="arboles"
+                min="1"
+                placeholder="Ejemplo: 12"
+            >
+
+        </div>
+
+
+        <button
+            class="primary-button"
+            onclick="simularReforestacion()">
+
+             Iniciar simulación
+
+        </button>
+
+
+        <div id="resultadoReforestacion"
+             class="resultado">
+
+
+            <h3>Resultados de la siembra</h3>
+
+
+            <div id="listaSiembra"
+                 class="siembra-lista">
+            </div>
+
+
+            <p id="totalArboles"></p>
+
+            <p id="promedioArboles"></p>
+
+
+            <div id="mensajeEco"
+                 class="eco-message">
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+<footer>
+
+    <p>
+        Programa 3 · Estructuras Repetitivas
+    </p>
+
+</footer>
+
+
+<script src="../js/reforestacion.js"></script>
+
+</body>
+
+</html>
